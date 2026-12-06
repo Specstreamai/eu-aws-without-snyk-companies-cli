@@ -1,0 +1,51 @@
+company_name,domain,stack_description,domain_authority,country,server_platform,hiring_status,source
+Typeform,typeform.com,Uses Amazon Web Services without Snyk,73,Spain,Envoy,Not hiring,https://trust.typeform.com/subprocessors
+Atlassian,atlassian.com,Uses Amazon Web Services without Snyk,70,United States,Atlassianedge,Hiring (487 open roles),https://www.atlassian.com/legal/sub-processors
+Check Point Software,checkpoint.com,Uses Amazon Web Services without Snyk,63,United States,Apache,Not hiring,https://www.checkpoint.com/sub-processors-list/
+FlippingBook,flippingbook.com,Uses Amazon Web Services without Snyk,60,European Union,Nginx,Not hiring,https://flippingbook.com/help/legal/subprocessors
+Cision GDPR,cision.com,Uses Amazon Web Services without Snyk,58,European Union,Cloudflare,Not hiring,https://privacy.cision.com/Sub-Processors
+TalentLMS,talentlms.com,Uses Amazon Web Services without Snyk,56,European Union,Apache,Not hiring,https://www.talentlms.com/subprocessors
+Veeam Software,veeam.com,Uses Amazon Web Services without Snyk,55,United States,Nginx,Hiring (4 open roles),https://www.veeam.com/legal/approved-subprocessors.html
+Aikido,aikido.dev,Uses Amazon Web Services without Snyk,55,Belgium,Vercel,Not hiring,https://trustcenter.aikido.dev/subprocessors
+Checkout.com,checkout.com,Uses Amazon Web Services without Snyk,55,European Union,Cloudflare,Not hiring,https://trust.checkout.com/subprocessors
+Weezevent,weezevent.com,Uses Amazon Web Services without Snyk,54,France,Apache,Hiring (28 open roles),https://weezevent.com/en-ca/subprocessors-notification/
+Rapyd,rapyd.net,Uses Amazon Web Services without Snyk,54,European Union,Amazon S3,Not hiring,https://www.rapyd.net/security-compliance/subsidiaries-and-sub-processors/
+Sketch,sketch.com,Uses Amazon Web Services without Snyk,54,European Union,Netlify,Not hiring,https://www.sketch.com/subprocessors/
+Sessionize,sessionize.com,Uses Amazon Web Services without Snyk,52,European Union,Microsoft IIS,Not hiring,https://sessionize.com/trust/subprocessors
+Teamtailor,teamtailor.com,Uses Amazon Web Services without Snyk,51,Sweden,Nginx,Hiring (2718 open roles),https://trust.teamtailor.com/subprocessors
+MakeCommerce,makecommerce.net,Uses Amazon Web Services without Snyk,50,Estonia,Apache,Not hiring,https://makecommerce.net/data-sub-processors/
+Kaseya,kaseya.com,Uses Amazon Web Services without Snyk,49,Poland,Cloudflare,Hiring (39 open roles),https://www.kaseya.com/legal/subprocessors/
+CHEQ,cheq.ai,Uses Amazon Web Services without Snyk,49,European Union,Cloudflare,Not hiring,https://cheq.ai/sub-processors/
+IDEXX US,idexx.com,Uses Amazon Web Services without Snyk,48,United States,Cloudflare,Hiring (3721 open roles),https://www.idexx.com/en/about-idexx/terms-of-sale/dpa-subprocessors/
+Unless,unless.com,Uses Amazon Web Services without Snyk,48,Netherlands,Amazon S3,Not hiring,https://unless.com/en/legal/customers/sub-processors/
+itslearning,itslearning.com,Uses Amazon Web Services without Snyk,47,Norway,Cloudflare,Not hiring,https://de.itslearning.com/privacy-commitment/gdpr/sub-processors
+FactorialHR,factorialhr.com,Uses Amazon Web Services without Snyk,46,Spain,Cowboy,Hiring (108 open roles),https://factorial.com/sub-processors
+Kundo,kundo.se,Uses Amazon Web Services without Snyk,46,Sweden,Cloudflare,Hiring (6 open roles),https://kb.kundo.se/guide/gdpr-underbitraden
+Brainlabs,brainlabsdigital.com,Uses Amazon Web Services without Snyk,46,United Kingdom,Cloudflare,Not hiring,https://www.brainlabsdigital.com/subprocessors/
+Presidio,presidio.com,Uses Amazon Web Services without Snyk,46,Global,Cloudflare,Not hiring,https://trust.presidio.com/subprocessors
+Langfuse,langfuse.com,Uses Amazon Web Services without Snyk,45,European Union,Cloudflare,Not hiring,https://python-sdk-v3.docs-snapshot.langfuse.com/security/subprocessors/
+Learnifier,learnifier.com,Uses Amazon Web Services without Snyk,45,Sweden,Nginx,Not hiring,https://www.learnifier.com/subprocessors
+eSquirrel,esquirrel.com,Uses Amazon Web Services without Snyk,44,European Union,Cloudflare,Not hiring,https://esquirrel.com/at/sub-processors/
+Crimtan,crimtan.com,Uses Amazon Web Services without Snyk,43,Global,Nginx,Not hiring,https://trust.crimtan.com/subprocessors
+Incrowdsports,incrowdsports.com,Uses Amazon Web Services without Snyk,43,United Kingdom,Nginx,Not hiring,https://www.incrowdsports.com/product-sub-processor-notice
+Showpad,showpad.com,Uses Amazon Web Services without Snyk,43,European Union,Amazon CloudFront,Not hiring,https://www.showpad.com/subprocessors
+Skidata,skidata.com,Uses Amazon Web Services without Snyk,42,Austria,Cloudflare,Hiring (7 open roles),https://www.skidata.com/subprocessors
+Dstny,dstny.se,Uses Amazon Web Services without Snyk,41,Sweden,Cloudflare,Not hiring,https://www.dstny.se/om/gdpr/sub-processors
+Simpli.fi,simpli.fi,Uses Amazon Web Services without Snyk,41,Finland,Cloudflare,Not hiring,https://trust.simpli.fi/subprocessors
+bsport,bsport.io,Uses Amazon Web Services without Snyk,40,Spain,Amazon S3,Hiring (31 open roles),https://trust.bsport.io/subprocessors
+Corilus,corilus.be,Uses Amazon Web Services without Snyk,40,Belgium,Cloudflare,Hiring (17 open roles),https://www.corilus.be/subverwerkers-kine
+Employment Hero HR,employmenthero.com,Uses Amazon Web Services without Snyk,40,European Union,Nginx,Hiring (1 open roles),https://trust.employmenthero.com/subprocessors
+OfficeRnD,officernd.com,Uses Amazon Web Services without Snyk,40,European Union,Cloudflare,Not hiring,https://www.officernd.com/privacy/sub-processors/
+Powerful Medical,powerfulmedical.com,Uses Amazon Web Services without Snyk,40,European Union,LiteSpeed,Not hiring,https://trust.powerfulmedical.com/subprocessors
+Raklet Data Privacy,raklet.com,Uses Amazon Web Services without Snyk,40,Italy,Cloudflare,Not hiring,https://www.raklet.com/legal/subprocessors/
+HiBob,hibob.com,Uses Amazon Web Services without Snyk,39,Global,Cloudflare,Hiring (3 open roles),https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/
+Quinyx,quinyx.com,Uses Amazon Web Services without Snyk,38,Sweden,Cloudflare,Hiring (15 open roles),https://trust.quinyx.com/subprocessors
+DataSnipper,datasnipper.com,Uses Amazon Web Services without Snyk,38,European Union,Cloudflare,Not hiring,https://trust.datasnipper.com/subprocessors
+SalesQL,salesql.com,Uses Amazon Web Services without Snyk,38,European Union,Cloudflare,Not hiring,https://salesql.com/legal/subprocessors
+ThreatQuotient,threatq.com,Uses Amazon Web Services without Snyk,38,Saudi Arabia,Cloudflare,Not hiring,https://www.threatq.com/threatquotient-subprocessors
+Amio,amio.io,Uses Amazon Web Services without Snyk,37,European Union,Cloudflare,Not hiring,https://www.amio.io/sub-processors
+Intergral,intergral.com,Uses Amazon Web Services without Snyk,37,European Union,Pressidium,Not hiring,https://trust.intergral.com/subprocessors
+PerfectGym Software,perfectgym.com,Uses Amazon Web Services without Snyk,37,Poland,Netlify,Not hiring,https://www.perfectgym.com/en/sub-processors
+RUMvision,rumvision.com,Uses Amazon Web Services without Snyk,37,European Union,Nginx,Not hiring,https://www.rumvision.com/statements/service-providers-subprocessors/
+Jelou,jelou.ai,Uses Amazon Web Services without Snyk,36,Spain,Cloudflare,Not hiring,https://trust.jelou.ai/subprocessors
+Monizze,monizze.be,Uses Amazon Web Services without Snyk,36,Belgium,Apache,Not hiring,https://security.monizze.be/subprocessors
